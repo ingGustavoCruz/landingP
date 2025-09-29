@@ -3,22 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Webinar Landing Page</title>
+  <title>Landing Page Curso</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="icon" href="assets/KAI_OB.png" type="image/x-icon">
+  <link rel="icon" href="assets/monito01.png" type="image/x-icon">
   <style>
     body {
-      background: #f5f7fa;
+      background: #e6e9ec;
       font-family: Arial, sans-serif;
     }
-    .hero {
-  background: url('assets/fondo.jpg') center center/cover no-repeat;
-  color: #fff;
-  padding: 9rem 1rem; /* aumenta el espacio arriba y abajo */
-  min-height: 600px;  /* asegura una altura mínima */
+
+.hero {
+  position: relative;
+  width: 100%;
   text-align: center;
+  /* overflow: hidden; */
 }
+
+/* La imagen ocupa todo el ancho y mantiene proporción */
+.hero-img {
+  width: 100%;       /* 100% del ancho */
+  height: auto;      /* mantiene proporción */
+  display: block;
+}
+
+/* Contenido centrado sobre la imagen */
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  padding: 1rem;
+  width: 90%;
+}
+.container h2 strong {
+  color: #021944; 
+}
+#formulario:focus {
+  outline: none;
+}
+
     .form-section {
       background: #fff;
       padding: 2rem;
@@ -58,86 +83,86 @@
 <body>
 
   <!-- Hero Section -->
-  <section class="hero">
-    <h1 class="fw-bold">Webinar Exclusivo</h1>
-    <p class="lead">
-      Los 4 pilares de tu Hotel: Costos, Gastos, ingreso y satisfacción de clientes internos y externos.
-    </p>
-    <p>
-      ¿Cómo unirlos en un solo reporte y lograr una mejora a corto plazo? a través de SIX SIGMA.</</p>
-    <p><strong>Fecha:</strong> 22 de septiembre, 7:00 PM (CDMX)</p>
-  </section>
+<section class="hero">
+  <img src="assets/fondo.png" alt="Fondo hero" class="hero-img">
+</section>
 
-  <div class="container my-5 text-justify">
-    <div class="row align-items-center">
-      <h3 class="">  
-        El objetivo principal de esta capacitación es proporcionar a los
-        participantes una comprensión profunda y práctica de las cuatro patas de
-        la mesa fundamentales para la rentabilidad de una empresa hotelera:
-        gastos, costos, ingresos y huéspedes. A través de un análisis detallado de
-        cada uno de estos elementos, los participantes aprenderán a identificar
-        áreas de mejora, implementar estrategias efectivas y tomar decisiones
-        informadas que impulsen el éxito y la sostenibilidad a largo plazo del
-        hotel.
-      </h3>
-      <div class="text-azul"></div>
-      <h5 class="">
-        Además de realizar un documento de dos hojas de resumen que les
-        ayudará a tener una visión de como incrementar tus ingresos a través de
-        la satisfacción de huéspedes, sin afectar tus costos y buscando disminuir
-        tus gastos enfocados a tus necesidades; siendo la formula mágica de este
-        curso para mejorar tus objetivos.
-      </h5>
-      <div class="text-azul"></div>
+  <div class="container text-center">
+    <div class="row align-items-center mt-5">
+      <h1 class="fw-bold">Curso Exclusivo</h1>
+    <p class="lead">
+      Los 4 pilares del DESARROLLO WEB: HTML/CSS, JS, PHP y MySQL.
+    </p>
+    <div class="text-azul"></div>
   </div>
 
+  <div class="container text-justify">
+    <div class="row align-items-center">
+      <h2 class="text-center">  
+        <strong>Aprende a programar desde cero y potencia tu carrera en el mundo tech.</strong>
+      </h2>
+  </div>
 
-  <div class="container my-5">
+<div class="text-azul"></div>
+  
+  <div class="container">
     <div class="row align-items-center">
       <div class="col-md-6 text-center mb-3 mb-md-0">
-        <img src="assets/gestionHotel.png" alt="" class="img-fluid" style="max-height:20%;">
+        <img src="assets/DWR.png" alt="" class="img-fluid" style="max-height:20%;">
       </div>
       <div class="col-md-6 text-justify">
         <h2 class="">
-          Al finalizar esta capacitación, los participantes estarán equipados con las
-          herramientas y el conocimiento necesarios para optimizar la gestión de
-          su hotel y lograr una mayor rentabilidad.      
+          Al finalizar este curso, los participantes estarán equipados con las
+          herramientas y el conocimiento necesarios para desempeñar funciones de 
+          <strong>Desarrollador Web Full-Stack</strong>.      
         </h2>
       </div>
     </div>
   </div>
+<div class="text-azul"></div>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center mb-3 mb-md-0">
+        <h2 class="">
+          Como proyecto final del curso, los participantes generaran un SISTEMA CRUD:      
+        </h2>
+      </div>
+      <div class="col-md-6 text-justify">
+        <img src="assets/crud.png" alt="" class="img-fluid" style="max-height:20%;">
+      </div>
+    </div>
+  </div>
 
-  <div class="container my-5">
+<div class="text-azul"></div>
+  <div class="container">
     <div class="row align-items-center">
       <div class="col-md-6 text-justify">
-        <h1 class="fw-bold">¿Por qué es valioso este curso?</h1>
+        <h1 class="fw-bold text-center">¿Por qué es valioso este curso?</h1>
         <p>
-          Vamos a presentar un curso de análisis donde en dos hojas podrás ver tu
-          Hotel de forma general a través de la especialidad en SIX SIGMA; esto no
-          existe en Hotelería y se encuentra en proceso de patente, pero vamos a
-          compartirlo porque SECTUR Sureste quiere que la Hotelería de la región
-          potencialice exponencialmente la satisfacción de huéspedes e ingresos;
-          generando un crecimiento en la derrama económica.
+          Aprenderás a crear un sitio web sumergiéndote en las mejores prácticas del diseño web responsive, trabajando con diversos lenguajes. Obtendrás una sólida base de frontend, backend, base de datos, manejo de procesos distribuidos y despliegue en plataformas web.
         </p>
       </div>
-      <div class="col-md-6 text-center mb-3 mb-md-0">
+      <div class="container col-md-6 text-center mb-3 mb-md-0">
         <img src="assets/4pilaresSF.png" alt="" class="img-fluid" style="max-height:30%;">
+        <h2 class="lead fw-bold">
+          <strong>Los 4 pilares del DESARROLLO WEB: HTML/CSS, JS, PHP y MySQL.</strong> 
+        </h2>
       </div>
     </div>
   </div>
   
   <div class="text-center">
-    <a href="#formulario" class="btn btn-light btn-lg mt-3" style="color: #1e3c72; font-weight: bold;">
+    <a href="#formulario" class="btn btn-light btn-lg mt-3" id="btn" style="color: #1e3c72; font-weight: bold;">
       Obtener más Información
     </a>
   </div>
 
   <div class="text-min">
-    <h1 class="fw-bold">¡Todo esto en sólo 90 minutos!</h1>
+    <h1 class="fw-bold">¡Todo esto en sólo 360 minutos!</h1>
   </div>
 
   <!-- Sección Ponente -->
-  <div class="container my-5">
+  <div class="container">
     <div class="row align-items-center">
       <!-- Columna 1: Foto -->
       <div class="col-12 col-md-6 text-center mb-3 mb-md-0">
@@ -147,22 +172,19 @@
       </div>
       <!-- Columna 2: Info -->
       <div class="col-12 col-md-6 text-justify">
-        <h1 class="fw-bold">Gloria Elsa De Maria y Campos Franco</h1>
+        <h1 class="fw-bold text-center">Ing. Erick Gustavo Cruz Barrios</h1>
         <p>
-          Gloria Elsa De Maria y Campos Franco ; actualmente soy la directora asociada de Grupo Garbinet que certifica en H a grandes cadenas hoteleras además de hacer Mystery shopper en los mismos, soy participante en la creación del estándar CONOCER ECO1217 “Aplicación de prácticas de higiene y desinfección por parte de los prestadores de servicios turísticos”, publicado en el Diario Oficial de la Federación el 29 Mayo del 2020; además de generar el proceso para que Garbinet sea reconocido como una UPCSST.
+          Desarrollador Web Full-Stack con más de 3 años de experiencia en aplicaciones web responsivas. Manejo tecnologías como JavaScript, React, Vue.js, PHP, Laravel, Node.js (en formación) y MySQL, aplicando buenas prácticas de desarrollo, optimización de rendimiento e integración de APIs.
         </p>
         <p>
-          He creado un sistema de auditorías a Hoteles para mejorar la satisfacción de los huéspedes en 2 meses ; pero además mejorar las perdidas por malos manejos en procesos que generan gastos y costos innecesarios ¿Cómo? A través de mi certificación en SIX SIGMA en la UNAM y buscando como implementarlo en hotelería.
-        </p>
-        <p>
-          Tengo una carrera que da inicio en la Hotelería a los 18 años haciendo mi primer manual de operaciones para un Hotel en Lázaro Cárdenas, Michoacán y posteriormente creciendo en la industria desde bartender para pagar mi Licenciatura en la Universidad de Turismo y ciencias administrativas, creciendo a pequeños pasos para posteriormente logrando llegar a una Dirección Corporativa de Calidad corporativa en los Hoteles Quinta Real y actualmente con Grupo Garbinet.
+          He participado en proyectos de impacto real en entornos corporativos y freelance, destacando por mi proactividad, colaboración interdisciplinaria y resolución de problemas. Busco crecer dentro de mi área, aportando soluciones escalables y eficientes en un entorno dinámico e innovador.
         </p>
       </div>
     </div>
   </div>
 
     <!-- Formulario -->
-  <div class="container my-5" id="formulario">
+  <div class="container py-4" id="formulario">
     <div class="form-section">
       <h3 class="text-center mb-4">Regístrate ahora</h3>
       <form id="registroForm">
@@ -196,30 +218,49 @@
     <!-- Footer -->
   <footer class="text-center text-white py-3" style="background: #1e3c72;">
     <div class="container d-flex flex-column flex-md-row align-items-center justify-content-center">
-      <img src="assets/KAI_NG.png" alt="KAI EXPERIENCE" style="height:40px; margin-right:10px;">
+      <img src="assets/monito01.png" alt="KAI EXPERIENCE" style="height:40px; margin-right:10px;">
       <p class="mb-0">Copyright © 
         <script>document.write(new Date().getFullYear())</script> 
-        creado por <strong>KAI EXPERIENCE</strong>
+        creado por <strong>Ing. Gustavo Cruz</strong>
       </p>
     </div>
   </footer>
 
-  <script>
-    document.getElementById("registroForm").addEventListener("submit", function(e) {
-      e.preventDefault();
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const btn = document.getElementById('btn');
+  const target = document.getElementById('formulario');
 
-      // Captura los datos
-      const nombre = document.getElementById("nombre").value;
-      const correo = document.getElementById("correo").value;
-      const telefono = document.getElementById("telefono").value;
+  if (!btn) return console.warn('No se encontró #btn');
+  if (!target) return console.warn('No se encontró #formulario');
 
-      // Aquí puedes enviar la info a tu backend con fetch/AJAX
-      console.log({ nombre, correo, telefono });
+  btn.addEventListener('click', function (e) {
+    e.preventDefault();
 
-      // Redirige a la página de pago
-      window.location.href = "https://www.tupagina.com/pago"; // Cambiar por tu pasarela de pago real
-    });
-  </script>
+    // Si tienes header fijo, lo detectamos (ajusta el selector si tu header tiene otra clase)
+    const fixedHeader = document.querySelector('.fixed-top, header, .navbar');
+    const headerHeight = fixedHeader ? fixedHeader.getBoundingClientRect().height : 0;
+
+    // Cálculo exacto de la posición a donde scrollear
+    const rect = target.getBoundingClientRect();
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    const targetY = Math.max(0, rect.top + scrollTop - headerHeight - 12); // 12px de margen
+
+    // Intenta scroll suave moderno
+    if ('scrollBehavior' in document.documentElement.style) {
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    } else {
+      // Fallback para navegadores antiguos
+      window.scrollTo(0, targetY);
+    }
+
+    // Accesibilidad: enfocar el formulario (pero sin mover el scroll de nuevo)
+    target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
+  });
+});
+</script>
+
 
 </body>
 </html>
